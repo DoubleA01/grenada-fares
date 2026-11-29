@@ -159,6 +159,10 @@
     {
       "time": "2026-11-29T11:58:05+00:00",
       "price": 951
+    },
+    {
+      "time": "2026-11-29T22:10:12+00:00",
+      "price": 951
     }
   ],
   "trip": {
@@ -172,7 +176,7 @@
     "travel_class": "economy",
     "fare_name": "Standard"
   },
-  "last_checked": "2026-11-29T11:58:05+00:00",
+  "last_checked": "2026-11-29T22:10:12+00:00",
   "top_options": [
     {
       "price": 771,
@@ -274,7 +278,7 @@
       "GND"
     ],
     "return": {
-      "price": 796,
+      "price": 771,
       "airlines": [
         "Air Canada"
       ],
@@ -303,7 +307,7 @@
       "1 free carry-on",
       "1st checked bag: 90"
     ],
-    "lowest_any_fare": 796,
+    "lowest_any_fare": 771,
     "all_fares": [
       {
         "fare_name": "Basic",
