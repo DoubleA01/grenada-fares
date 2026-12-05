@@ -187,6 +187,10 @@
     {
       "time": "2026-12-04T22:31:31+00:00",
       "price": 952
+    },
+    {
+      "time": "2026-12-05T11:59:12+00:00",
+      "price": 952
     }
   ],
   "trip": {
@@ -200,7 +204,7 @@
     "travel_class": "economy",
     "fare_name": "Standard"
   },
-  "last_checked": "2026-12-04T22:31:31+00:00",
+  "last_checked": "2026-12-05T11:59:12+00:00",
   "top_options": [
     {
       "price": 772,
@@ -239,23 +243,23 @@
       ]
     },
     {
-      "price": 1614,
+      "price": 1510,
       "airlines": [
         "Air Canada",
         "Caribbean Airlines"
       ],
       "flight_numbers": [
-        "AC 1802",
-        "BW 415",
+        "AC 1840",
+        "BW 445",
         "BW 430"
       ],
       "stops": 2,
-      "duration_min": 1290,
-      "depart": "2027-07-28 10:40",
+      "duration_min": 1380,
+      "depart": "2027-07-28 09:10",
       "arrive": "2027-07-29 08:10",
       "route": [
         "YYZ",
-        "KIN",
+        "BGI",
         "POS",
         "GND"
       ]
