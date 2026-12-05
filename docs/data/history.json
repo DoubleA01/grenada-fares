@@ -191,6 +191,10 @@
     {
       "time": "2026-12-05T11:59:12+00:00",
       "price": 952
+    },
+    {
+      "time": "2026-12-05T22:19:29+00:00",
+      "price": 952
     }
   ],
   "trip": {
@@ -204,10 +208,10 @@
     "travel_class": "economy",
     "fare_name": "Standard"
   },
-  "last_checked": "2026-12-05T11:59:12+00:00",
+  "last_checked": "2026-12-05T22:19:29+00:00",
   "top_options": [
     {
-      "price": 772,
+      "price": 777,
       "airlines": [
         "Air Canada"
       ],
