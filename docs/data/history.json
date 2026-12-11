@@ -219,6 +219,10 @@
     {
       "time": "2026-12-10T18:14:36+00:00",
       "price": 984
+    },
+    {
+      "time": "2026-12-11T19:37:01+00:00",
+      "price": 982
     }
   ],
   "trip": {
@@ -232,10 +236,10 @@
     "travel_class": "economy",
     "fare_name": "Standard"
   },
-  "last_checked": "2026-12-10T18:14:36+00:00",
+  "last_checked": "2026-12-11T19:37:01+00:00",
   "top_options": [
     {
-      "price": 809,
+      "price": 807,
       "airlines": [
         "Air Canada"
       ],
@@ -252,7 +256,7 @@
       ]
     },
     {
-      "price": 1365,
+      "price": 1366,
       "airlines": [
         "Caribbean Airlines"
       ],
@@ -318,7 +322,7 @@
   "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhoeEgoyMDI3LTA3LTI4agcIARIDWVlacgcIARIDR05EGh4SCjIwMjctMDgtMjlqBwgBEgNHTkRyBwgBEgNZWVpAAUgBcAGYAQE&tfu=EgIIAQ",
   "last_error": null,
   "current": {
-    "price": 984,
+    "price": 982,
     "airlines": [
       "Air Canada"
     ],
@@ -367,7 +371,7 @@
     "all_fares": [
       {
         "fare_name": "Basic",
-        "price": 804,
+        "price": 802,
         "includes": [
           "Seat selection for a fee",
           "Last to board",
@@ -382,7 +386,7 @@
       },
       {
         "fare_name": "Standard",
-        "price": 984,
+        "price": 982,
         "includes": [
           "Seat selection for a fee",
           "Standard boarding",
@@ -397,7 +401,7 @@
       },
       {
         "fare_name": "Flex",
-        "price": 1174,
+        "price": 1172,
         "includes": [
           "Free seat selection",
           "Standard boarding",
@@ -412,7 +416,7 @@
       },
       {
         "fare_name": "Comfort",
-        "price": 1404,
+        "price": 1402,
         "includes": [
           "Free seat selection",
           "Priority boarding",
