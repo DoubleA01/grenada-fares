@@ -231,6 +231,10 @@
     {
       "time": "2026-12-13T17:46:04+00:00",
       "price": 978
+    },
+    {
+      "time": "2026-12-14T19:18:55+00:00",
+      "price": 974
     }
   ],
   "trip": {
@@ -244,10 +248,10 @@
     "travel_class": "economy",
     "fare_name": "Standard"
   },
-  "last_checked": "2026-12-13T17:46:04+00:00",
+  "last_checked": "2026-12-14T19:18:55+00:00",
   "top_options": [
     {
-      "price": 804,
+      "price": 799,
       "airlines": [
         "Air Canada"
       ],
@@ -283,7 +287,7 @@
       ]
     },
     {
-      "price": 1517,
+      "price": 1516,
       "airlines": [
         "Air Canada",
         "Caribbean Airlines"
@@ -330,7 +334,7 @@
   "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhoeEgoyMDI3LTA3LTI4agcIARIDWVlacgcIARIDR05EGh4SCjIwMjctMDgtMjlqBwgBEgNHTkRyBwgBEgNZWVpAAUgBcAGYAQE&tfu=EgIIAQ",
   "last_error": null,
   "current": {
-    "price": 978,
+    "price": 974,
     "airlines": [
       "Air Canada"
     ],
@@ -346,7 +350,7 @@
       "GND"
     ],
     "return": {
-      "price": 863,
+      "price": 794,
       "airlines": [
         "Air Canada"
       ],
@@ -375,11 +379,11 @@
       "1 free carry-on",
       "1st checked bag: 90"
     ],
-    "lowest_any_fare": 863,
+    "lowest_any_fare": 794,
     "all_fares": [
       {
         "fare_name": "Basic",
-        "price": 798,
+        "price": 794,
         "includes": [
           "Seat selection for a fee",
           "Last to board",
@@ -394,7 +398,7 @@
       },
       {
         "fare_name": "Standard",
-        "price": 978,
+        "price": 974,
         "includes": [
           "Seat selection for a fee",
           "Standard boarding",
@@ -409,7 +413,7 @@
       },
       {
         "fare_name": "Flex",
-        "price": 1168,
+        "price": 1164,
         "includes": [
           "Free seat selection",
           "Standard boarding",
@@ -424,7 +428,7 @@
       },
       {
         "fare_name": "Comfort",
-        "price": 1398,
+        "price": 1394,
         "includes": [
           "Free seat selection",
           "Priority boarding",
