@@ -247,6 +247,10 @@
     {
       "time": "2026-12-17T19:45:06+00:00",
       "price": 973
+    },
+    {
+      "time": "2026-12-18T09:38:58+00:00",
+      "price": 973
     }
   ],
   "trip": {
@@ -260,10 +264,10 @@
     "travel_class": "economy",
     "fare_name": "Standard"
   },
-  "last_checked": "2026-12-17T19:45:06+00:00",
+  "last_checked": "2026-12-18T09:38:58+00:00",
   "top_options": [
     {
-      "price": 799,
+      "price": 793,
       "airlines": [
         "Air Canada"
       ],
@@ -299,7 +303,7 @@
       ]
     },
     {
-      "price": 1565,
+      "price": 1511,
       "airlines": [
         "Air Canada",
         "Caribbean Airlines"
@@ -362,7 +366,7 @@
       "GND"
     ],
     "return": {
-      "price": 864,
+      "price": 793,
       "airlines": [
         "Air Canada"
       ],
@@ -391,7 +395,7 @@
       "1 free carry-on",
       "1st checked bag: 90"
     ],
-    "lowest_any_fare": 864,
+    "lowest_any_fare": 793,
     "all_fares": [
       {
         "fare_name": "Basic",
