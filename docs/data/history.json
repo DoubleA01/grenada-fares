@@ -295,6 +295,10 @@
     {
       "time": "2026-12-23T20:43:18+00:00",
       "price": 966
+    },
+    {
+      "time": "2026-12-24T10:25:35+00:00",
+      "price": 922
     }
   ],
   "trip": {
@@ -308,10 +312,10 @@
     "travel_class": "economy",
     "fare_name": "Standard"
   },
-  "last_checked": "2026-12-23T20:43:18+00:00",
+  "last_checked": "2026-12-24T10:25:35+00:00",
   "top_options": [
     {
-      "price": 786,
+      "price": 742,
       "airlines": [
         "Air Canada"
       ],
@@ -328,7 +332,7 @@
       ]
     },
     {
-      "price": 1368,
+      "price": 1367,
       "airlines": [
         "Caribbean Airlines"
       ],
@@ -347,7 +351,7 @@
       ]
     },
     {
-      "price": 1508,
+      "price": 1431,
       "airlines": [
         "Air Canada",
         "Caribbean Airlines"
@@ -369,7 +373,7 @@
       ]
     },
     {
-      "price": 1905,
+      "price": 1904,
       "airlines": [
         "American"
       ],
@@ -390,11 +394,11 @@
       ]
     }
   ],
-  "price_level": "typical",
+  "price_level": "low",
   "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhoeEgoyMDI3LTA3LTI4agcIARIDWVlacgcIARIDR05EGh4SCjIwMjctMDgtMjlqBwgBEgNHTkRyBwgBEgNZWVpAAUgBcAGYAQE&tfu=EgIIAQ",
   "last_error": null,
   "current": {
-    "price": 966,
+    "price": 922,
     "airlines": [
       "Air Canada"
     ],
@@ -410,7 +414,7 @@
       "GND"
     ],
     "return": {
-      "price": 786,
+      "price": 742,
       "airlines": [
         "Air Canada"
       ],
@@ -439,11 +443,11 @@
       "1 free carry-on",
       "1st checked bag: 90"
     ],
-    "lowest_any_fare": 786,
+    "lowest_any_fare": 742,
     "all_fares": [
       {
         "fare_name": "Basic",
-        "price": 786,
+        "price": 742,
         "includes": [
           "Seat selection for a fee",
           "Last to board",
@@ -458,7 +462,7 @@
       },
       {
         "fare_name": "Standard",
-        "price": 966,
+        "price": 922,
         "includes": [
           "Seat selection for a fee",
           "Standard boarding",
@@ -473,7 +477,7 @@
       },
       {
         "fare_name": "Flex",
-        "price": 1156,
+        "price": 1112,
         "includes": [
           "Free seat selection",
           "Standard boarding",
@@ -488,7 +492,7 @@
       },
       {
         "fare_name": "Comfort",
-        "price": 1386,
+        "price": 1342,
         "includes": [
           "Free seat selection",
           "Priority boarding",
