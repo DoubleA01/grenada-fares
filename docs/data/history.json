@@ -299,6 +299,10 @@
     {
       "time": "2026-12-24T10:25:35+00:00",
       "price": 922
+    },
+    {
+      "time": "2026-12-24T20:39:58+00:00",
+      "price": 930
     }
   ],
   "trip": {
@@ -312,10 +316,10 @@
     "travel_class": "economy",
     "fare_name": "Standard"
   },
-  "last_checked": "2026-12-24T10:25:35+00:00",
+  "last_checked": "2026-12-24T20:39:58+00:00",
   "top_options": [
     {
-      "price": 742,
+      "price": 750,
       "airlines": [
         "Air Canada"
       ],
@@ -398,7 +402,7 @@
   "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhoeEgoyMDI3LTA3LTI4agcIARIDWVlacgcIARIDR05EGh4SCjIwMjctMDgtMjlqBwgBEgNHTkRyBwgBEgNZWVpAAUgBcAGYAQE&tfu=EgIIAQ",
   "last_error": null,
   "current": {
-    "price": 922,
+    "price": 930,
     "airlines": [
       "Air Canada"
     ],
@@ -414,7 +418,7 @@
       "GND"
     ],
     "return": {
-      "price": 742,
+      "price": 750,
       "airlines": [
         "Air Canada"
       ],
@@ -443,11 +447,11 @@
       "1 free carry-on",
       "1st checked bag: 90"
     ],
-    "lowest_any_fare": 742,
+    "lowest_any_fare": 750,
     "all_fares": [
       {
         "fare_name": "Basic",
-        "price": 742,
+        "price": 750,
         "includes": [
           "Seat selection for a fee",
           "Last to board",
@@ -462,7 +466,7 @@
       },
       {
         "fare_name": "Standard",
-        "price": 922,
+        "price": 930,
         "includes": [
           "Seat selection for a fee",
           "Standard boarding",
@@ -477,7 +481,7 @@
       },
       {
         "fare_name": "Flex",
-        "price": 1112,
+        "price": 1120,
         "includes": [
           "Free seat selection",
           "Standard boarding",
@@ -492,7 +496,7 @@
       },
       {
         "fare_name": "Comfort",
-        "price": 1342,
+        "price": 1350,
         "includes": [
           "Free seat selection",
           "Priority boarding",
