@@ -347,6 +347,10 @@
     {
       "time": "2026-12-30T10:47:28+00:00",
       "price": 990
+    },
+    {
+      "time": "2026-12-30T21:25:35+00:00",
+      "price": 990
     }
   ],
   "trip": {
@@ -360,7 +364,7 @@
     "travel_class": "economy",
     "fare_name": "Standard"
   },
-  "last_checked": "2026-12-30T10:47:28+00:00",
+  "last_checked": "2026-12-30T21:25:35+00:00",
   "top_options": [
     {
       "price": 810,
@@ -380,7 +384,7 @@
       ]
     },
     {
-      "price": 1367,
+      "price": 1332,
       "airlines": [
         "Caribbean Airlines"
       ],
@@ -399,24 +403,23 @@
       ]
     },
     {
-      "price": 1511,
+      "price": 1485,
       "airlines": [
-        "Air Canada",
-        "Caribbean Airlines"
+        "American"
       ],
       "flight_numbers": [
-        "AC 1840",
-        "BW 445",
-        "BW 430"
+        "AA 4556",
+        "AA 3095",
+        "AA 1546"
       ],
       "stops": 2,
-      "duration_min": 1380,
-      "depart": "2027-07-28 09:10",
-      "arrive": "2027-07-29 08:10",
+      "duration_min": 1367,
+      "depart": "2027-07-28 15:17",
+      "arrive": "2027-07-29 14:04",
       "route": [
         "YYZ",
-        "BGI",
-        "POS",
+        "LGA",
+        "MIA",
         "GND"
       ]
     },
