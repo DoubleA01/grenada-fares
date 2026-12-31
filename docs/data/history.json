@@ -355,6 +355,10 @@
     {
       "time": "2026-12-31T10:58:13+00:00",
       "price": 989
+    },
+    {
+      "time": "2026-12-31T21:24:38+00:00",
+      "price": 989
     }
   ],
   "trip": {
@@ -368,7 +372,7 @@
     "travel_class": "economy",
     "fare_name": "Standard"
   },
-  "last_checked": "2026-12-31T10:58:13+00:00",
+  "last_checked": "2026-12-31T21:24:38+00:00",
   "top_options": [
     {
       "price": 809,
